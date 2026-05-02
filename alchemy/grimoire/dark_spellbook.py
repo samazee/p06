@@ -1,0 +1,11 @@
+from typing import List
+from alchemy.grimoire.dark_validator import validate_dark_ingredients
+
+
+def dark_spell_allowed_ingredients() -> List[str]:
+    return ["bats", "frogs", "arsenic", "eyeball"]
+
+
+def dark_spell_record(spell_name: str, ingredients: str) -> str:
+    result = validate_dark_ingredients(ingredients)
+    return f"Dark spell recorded: {spell_name} ({result})"
